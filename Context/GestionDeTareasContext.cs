@@ -15,8 +15,8 @@ namespace GestionDeTareas.Context
 
 
 
-        DbSet<Tarea> Tareas { get; set; } = null!;
-        DbSet<Usuario> Usuarios { get; set; } = null!;
+        public DbSet<Tarea> Tareas { get; set; } = null!;
+        public DbSet<Usuario> Usuarios { get; set; } = null!;
 
     }
 }
